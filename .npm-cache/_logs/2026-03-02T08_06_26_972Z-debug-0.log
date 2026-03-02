@@ -1,0 +1,40 @@
+0 verbose cli D:\Node\node.exe D:\Node\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.17.0
+3 silly config load:file:D:\Node\node_modules\npm\npmrc
+4 silly config load:file:D:\workSpace\QKeyon\DZ_Q\.npmrc
+5 silly config load:file:C:\Users\LENOVO\.npmrc
+6 silly config load:file:D:\nodejs\node_global\etc\npmrc
+7 verbose title npm create vite@latest frontend vue
+8 verbose argv "--cache" ".npm-cache" "create" "vite@latest" "frontend" "--template" "vue"
+9 verbose logfile logs-max:10 dir:D:\workSpace\QKeyon\DZ_Q\.npm-cache\_logs\2026-03-02T08_06_26_972Z-
+10 verbose logfile D:\workSpace\QKeyon\DZ_Q\.npm-cache\_logs\2026-03-02T08_06_26_972Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/create-vite 1482ms (cache miss)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 http fetch GET 200 https://registry.npmjs.org/npm 1938ms
+16 silly idealTree buildDeps
+17 silly fetch manifest create-vite@8.3.0
+18 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/create-vite 417ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+21 silly placeDep ROOT create-vite@8.3.0 OK for:  want: 8.3.0
+22 silly reify moves {}
+23 silly audit bulk request { 'create-vite': [ '8.3.0' ] }
+24 http cache create-vite@https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz 0ms (cache hit)
+25 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz. Extracting by manifest.
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 215ms
+27 silly audit report {}
+28 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz 575ms (cache miss)
+29 verbose cwd D:\workSpace\QKeyon\DZ_Q
+30 verbose os Windows_NT 10.0.26200
+31 verbose node v22.17.0
+32 verbose npm  v10.9.2
+33 notice
+33 notice New [31mmajor[39m version of npm available! [31m10.9.2[39m -> [34m11.11.0[39m
+33 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.11.0[39m
+33 notice To update run: [4mnpm install -g npm@11.11.0[24m
+33 notice  { force: true, [Symbol(proc-log.meta)]: true }
+34 verbose exit 0
+35 info ok
